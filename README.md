@@ -41,31 +41,11 @@ We're targeting the two **judge-scored** categories:
 
 ---
 
-##  Timeline
-
-| Phase | Dates | Goal |
-|---|---|---|
-| Proposal | Submitted  | — |
-| **Sprint 0: Setup & Learning** | Now → Dec 14, 2026 | Team, tools, design mockups, learn REST + AWS + Ring docs |
-| Finalists announced | Dec 14, 2026 |  |
-| **Sprint 1: Foundations** | Dec 15 → Dec 28 | Ring sandbox connected, backend skeleton, app shell (holiday-light sprint) |
-| **Sprint 2: Core Flow** | Dec 29 → Jan 11 | Detection event → check-in → alert contacts, working end to end |
-| **Sprint 3: Features** | Jan 12 → Jan 25 | Bathroom timer, EMS display, event log, Alexa voice |
-| **Sprint 4: Polish & Security** | Jan 26 → Feb 8 | UX polish, privacy/security review, real-device testing |
-| **Certification** | Feb 9 → Feb 15 | Submit to Ring Appstore certification (recommended date: Feb 15) |
-| Fixes & Go Live | Feb 16 → **Mar 1, 2027** | Pass certification and go live on the Ring Appstore (hard deadline) |
-| Adoption & Demo Prep | Mar → May 1, 2027 | Real users, feedback, demo video |
-| Demo Day | Early June 2027 | Ring HQ, Hawthorne, CA |
 
 ---
 
 ## Team & Roles
 
-| Member | Role | Owns |
-|---|---|---|
-| Laura Romero | **Team Lead · Hardware & Backend** | Ring device setup, Ring API integration, AWS backend, detection logic, alerts |
-| _[Teammate]_ | **Mobile Lead** | User + caregiver app, check-in screens, EMS display, event log UI |
-| _[Teammate]_ | **Security, Design & QA** | Privacy/security design, UI mockups, Alexa voice scripts, testing, demo video support |
 
 Everyone reviews pull requests, joins the weekly meeting, and helps test.
 
@@ -73,35 +53,10 @@ Everyone reviews pull requests, joins the weekly meeting, and helps test.
 
 ##  Tech Stack (proposed, to be confirmed once we have Ring developer docs)
 
-- **Ring:** Ring REST APIs, Ring sandbox (synthetic devices), Ring camera + sensor from the Challenge Kit
-- **Backend:** AWS (Lambda, API Gateway, DynamoDB, SNS for notifications). Language TBD (Python or Node.js).
-- **Mobile:** TBD by the Mobile Lead (React Native or Flutter likely)
-- **Voice:** Alexa Skills Kit
-- **Tools:** GitHub (code + GitHub Projects board), Discord (communication), Figma (design)
+
 
 ---
 
-## 📁 Repo Structure (planned)
-
-```
-still-here/
-├── README.md
-├── AGENTS.md            # Shared context for any AI coding assistant
-├── docs/
-│   ├── ARCHITECTURE.md  #  System design, components, data flow, API spec
-│   ├── ROLES.md
-│   ├── SPRINTS.md
-│   ├── SECURITY_PRIVACY.md
-│   └── CONTRIBUTING.md
-├── backend/
-├── mobile/              #  React Native (Expo) user + caregiver app
-├── alexa/
-└── design/
-```
-
----
-
-## How We Work
 
 - **Communication:** Discord. Reply within 24 hours on weekdays.
 - **Weekly meeting:** one weeknight, 30 minutes. Review the board and assign tasks.
